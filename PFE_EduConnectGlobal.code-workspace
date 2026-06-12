@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "name": "Backend (Django)",
+      "path": "Backen"
+    },
+    {
+      "name": "Frontend (React)",
+      "path": "Frontend"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.git": true
+    }
+  }
+}

@@ -1,0 +1,9 @@
+env/
+__pycache__/
+*.__py
+*.pyo
+.env
+media/
+db.sqLite3
+*.log
+*.sqLite3
